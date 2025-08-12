@@ -1,0 +1,259 @@
+:root {
+  --primary-color: #1d9bf0;
+  --background-color: #ffffff;
+  --text-color: #0f1419;
+  --text-secondary-color: #536471;
+  --border-color: #eff3f4;
+  --hover-color: #f7f7f7;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f5f8fa;
+  color: var(--text-color);
+}
+
+.app-container {
+  max-width: 700px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background-color: var(--background-color);
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+.login-form {
+  padding: 40px;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  text-align: center;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.login-form h2 {
+  margin-top: 0;
+}
+.login-form input {
+  display: block;
+  width: 250px;
+  padding: 12px;
+  margin: 20px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.home-page, .profile-page {
+  padding: 0 15px;
+}
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+  padding: 10px 0;
+  margin-bottom: 20px;
+  position: sticky;
+  top: 0;
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+}
+.user-session span a {
+  font-weight: bold;
+  margin-right: 15px;
+}
+.logout-button, .login-link {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 8px 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.login-prompt {
+  text-align: center;
+  color: var(--text-secondary-color);
+  padding: 20px;
+}
+
+.tweet-form {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 10px solid var(--border-color);
+}
+.tweet-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  padding: 10px;
+  font-size: 18px;
+  min-height: 80px;
+  resize: vertical;
+  outline: none;
+}
+.tweet-form button {
+  display: block;
+  margin-left: auto;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* --- Tweet List & Tweet --- */
+.tweet {
+  padding: 15px;
+  border-bottom: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.tweet:hover {
+  background-color: var(--hover-color);
+}
+.tweet-author {
+  font-weight: bold;
+  margin: 0 0 5px 0;
+}
+.tweet-text {
+  margin: 0 0 10px 0;
+  line-height: 1.4;
+}
+.like-button {
+  background: none;
+  border: none;
+  color: #e0245e;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 5px;
+}
+
+/* --- Profile Page --- */
+.profile-page h1 {
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+.link-button {
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.tweet-actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.comment-toggle-button {
+  background: none;
+  border: none;
+  color: var(--text-secondary-color);
+  cursor: pointer;
+  font-size: 14px;
+  padding: 5px;
+}
+
+.comments-section {
+  margin-top: 15px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 15px;
+}
+
+.comment-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.comment-form input {
+  flex-grow: 1;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+.comment-form button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.comments-list .comment {
+  padding: 10px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 14px;
+}
+
+.comments-list .comment:last-child {
+  border-bottom: none;
+}
+
+.comments-list .comment strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.comments-list .comment p {
+  margin: 0;
+}
+
+.error-message {
+  color: #e0245e;
+  background-color: rgba(224, 36, 94, 0.1);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.not-found-page {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.not-found-page h1 {
+  font-size: 2.5rem;
+}
+
+.not-found-page p {
+  font-size: 1.2rem;
+  color: var(--text-secondary-color);
+}
